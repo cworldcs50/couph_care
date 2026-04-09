@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "167487335936",
+    "project_id": "couph-care",
+    "storage_bucket": "couph-care.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:167487335936:android:872edcbb5efb62518572e5",
+        "android_client_info": {
+          "package_name": "com.example.couph_care"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDu6VDB1S2JwQE8dqvcJOKq_k0zZew7NfY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
